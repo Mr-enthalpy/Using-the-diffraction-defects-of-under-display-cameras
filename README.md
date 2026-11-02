@@ -1,17 +1,21 @@
-# UDC diffraction for spectral sensing
+# LCD computational-imaging prototype and UDC migration
 
-This research investigates whether intrinsic display-layer diffraction in an under-display camera topology can act as a wavelength-dependent spectral encoding channel, giving a camera spectral/material information beyond ordinary RGB imaging.
+Current direction, revised 2026-11-01: use an LCD-based laboratory platform to develop and validate spatial-spectral computational imaging, Deep Unrolling reconstruction and independent downstream processing, providing software and experimental methods for later migration to real UDC hardware.
 
 ```text
-Under-Display Camera Topology
-    -> Display-Induced Diffraction
-    -> Wavelength-Dependent Optical Encoding
-    -> Measured Calibration and Computational Decoding
-    -> Spectral / Material Information Beyond RGB
-    -> Task-Level Sensing
+Measured LCD PSFs -> reproducible simulation -> full 21-band N1 reconstruction
+                         independent R branch -> aligned downstream C
+                            -> documented limits and real-UDC interfaces
 ```
 
-The current system is a UDC-like laboratory optical prototype, not a commercial phone UDC. The first stage measures reproducibility and useful wavelength dependence under a fixed display state. Dynamic display coding is a separate later experimental variable. Material identification, face presentation-attack detection and transfer to a real phone are later possibilities requiring measured evidence. Complete spectral-cube reconstruction and reconstruction PSNR are not necessary research goals.
+The LCD-near-pupil apparatus is a controlled method prototype, not an optical equivalent of a commercial UDC. PSF, Bayer, sampling, noise and field-dependence assumptions cannot be transferred without calibration. Reliable local spectral-difference recovery is no longer a prerequisite for the prototype's independent reconstruction test. Negative D5.4 results remain archived; no universal spectral or downstream sensing gain is implied.
+
+D6 starts with a frozen G4 evaluation of the existing A6/control checkpoints, independent R/N1/C data flow, bounded downstream feasibility and a real-RAW calibration contract. Scalar observations must not be passed as Bayer. Any simulation-only R adapter identifies its privilege and limitations. The detailed decision is [recorded here](docs/research/2026-11-01-d6-direction.md); execution belongs to the reconstruction member. Existing integration pins are unchanged.
+
+The member's [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/codex/d6-g4-prototype/docs/reports/2026-11-01-d6/README.md)
+records the frozen G4 evaluation, independent simulation interface checks and
+downstream exposure audit. This research branch is not yet admitted through the
+Meta gitlink; consult that report for detailed results and remaining acceptance.
 
 ## Workspace ownership
 

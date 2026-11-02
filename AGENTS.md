@@ -2,9 +2,11 @@
 
 ## Research ontology
 
-The highest-level goal is intrinsic UDC display diffraction -> wavelength-dependent encoding -> spectral/material sensing beyond RGB. The present apparatus is a UDC-like laboratory prototype; do not equate it with a commercial phone or claim an unperformed mechanism experiment has passed.
+The current goal, revised by the user on 2026-11-01, is an LCD-based UDC method-development prototype: measured-PSF simulation, full 21-band Deep Unrolling reconstruction, independent downstream processing, and migration-ready experimental/software interfaces. Demonstrating universal or practically reliable spectral discrimination with the present LCD is not an acceptance prerequisite for this stage.
 
-Prioritize measurement repeatability, spectral information gain and task-level validity over algorithm complexity or reconstruction metrics. First establish useful wavelength dependence with a fixed display state. Dynamic display coding, material recognition, face presentation-attack detection and real-phone migration require separate evidence and explicit scope. Do not recast the project as a low-cost hyperspectral camera, a peak-cluster PSF pipeline, spectral-cube reconstruction, PSNR optimization or end-to-end mask optimization.
+The LCD-near-pupil layout is not optically equivalent to a real under-display camera. Its PSFs, Bayer response, spatial sampling, noise and field dependence cannot be extrapolated to a phone. Preserve D5.4's negative results and separate operator, reconstruction and downstream evidence. Reconstruction metrics document prototype performance; downstream improvements are empirical representation benefits unless independent physical evidence supports more. Do not claim a low-cost hyperspectral camera or universal spectral super-resolution.
+
+D5.4 recoverability diagnosis is archived. A6 remains the N1 baseline; larger networks are not a prerequisite for integration. The user authorized a once-frozen G4 evaluation of the 14 held-out reconstruction scenes, after committing exact models, controls, metrics and noise. Never use its results to retune or reselect. D6 implements independent R/N1 branches feeding C; classification labels/losses must not train N1. Scalar simulation adapters must be labelled simulation-only, never disguised as Bayer RAW. Dynamic display coding, material/liveness/identity tasks and real-device experiments still require separate evidence and scope. Reopen physical-recoverability or architecture research only for an explicitly justified later bottleneck.
 
 ## Ownership and instruction hierarchy
 
