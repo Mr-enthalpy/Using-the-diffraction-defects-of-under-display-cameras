@@ -12,10 +12,12 @@ The LCD-near-pupil apparatus is a controlled method prototype, not an optical eq
 
 D6 starts with a frozen G4 evaluation of the existing A6/control checkpoints, independent R/N1/C data flow, bounded downstream feasibility and a real-RAW calibration contract. Scalar observations must not be passed as Bayer. Any simulation-only R adapter identifies its privilege and limitations. The detailed decision is [recorded here](docs/research/2026-11-01-d6-direction.md); execution belongs to the reconstruction member. Existing integration pins are unchanged.
 
-The member's [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/codex/d6-g4-prototype/docs/reports/2026-11-01-d6/README.md)
+The member's [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md)
 records the frozen G4 evaluation, independent simulation interface checks and
-downstream exposure audit. This research branch is not yet admitted through the
-Meta gitlink; consult that report for detailed results and remaining acceptance.
+downstream exposure audit. The [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md)
+records data readiness and the frozen development experiment. Both are merged
+into the member's main branch; the Meta gitlink still retains its earlier
+admission. Consult the member reports for detailed results and remaining acceptance.
 
 ## Workspace ownership
 
