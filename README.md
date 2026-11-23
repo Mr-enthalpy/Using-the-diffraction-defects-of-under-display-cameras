@@ -40,6 +40,8 @@ On 2026-10-17 the UDC-like prototype completed its first real calibration and fi
 
 The member owns the [dated experimental acceptance and limitations](optic_system/docs/reports/2026-10-17-fixed-display-psf.md) and [local measurement roadmap](optic_system/docs/roadmap.md). The workspace now admits the combined dual-host workflow and acquisition-integrity fixes through its exact gitlink; a newly integrated software version is distinct from the historical experiment's acquisition commit. Raw data, private host configuration and generated experimental outputs remain outside Git.
 
+The separately authorized Axon 20 phone experiment has a [2026-11-23 exposure-response report](optic_system/docs/reports/2026-11-23-axon20-exposure-response.md) in the current development checkout (`codex/axon20-camera2-raw`, local report commit `8fe84c7`). Exposure-response diagnostics are complete; calibrated flat-field/radiometric linearity and point-source PSF acceptance remain pending. This report is unpublished development evidence outside the admitted gitlink, so a pin-only restore does not include it. Detailed observations and the actual acquisition version remain in the member report; this status link does not constitute software integration or optical equivalence with the LCD prototype.
+
 ## Clone and restore
 
 ```powershell
