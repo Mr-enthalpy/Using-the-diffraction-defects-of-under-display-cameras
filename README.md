@@ -50,6 +50,8 @@ The member's subsequent [first new-pipeline dark acceptance](optic_system/docs/r
 
 The subsequent [400–700 nm phone camera-parameter experiment](optic_system/docs/reports/2026-11-25-udc-band-camera-parameters.md) records 31 nominal TLS settings without a bandpass filter, exposure selection by the maximum pixel over all frames, and a 14 µs search start for the resumed bands. Independent checks accept the selected exposures and acquisition records for that fixed setup; source spectral purity and PSF wavelength mechanisms remain unverified. This phone experiment is development evidence outside the admitted gitlinks and does not change the LCD reconstruction's 21-band protocol.
 
+Its subsequent [31-band ROI/PSF analysis](optic_system/docs/reports/2026-11-25-udc-roi-psf-processing.md) derives fixed crops and signed unit-total kernels from the existing phone confirmations, retaining original amplitudes and recording background/noise limitations. It is offline development evidence, with separate acquisition and processing commits, and does not certify nonnegative physical kernels or advance Meta pins.
+
 ## Clone and restore
 
 ```powershell
