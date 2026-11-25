@@ -46,6 +46,8 @@ The phone's [2026-11-25 remote-environment deployment](optic_system/docs/reports
 
 The [2026-11-25 task-pipeline refactor](optic_system/docs/reports/2026-11-25-udc-task-pipeline.md) implements separate LCD laboratory and real-UDC Camera2 tasks on member branch `codex/udc-task-pipeline`, with shared array-level ROI/center analysis. Its [reuse and replacement map](optic_system/docs/task_pipeline.md) preserves source-specific calibration, records and coordinates. Local/remote software checks and existing-data replay are documented separately from future physical capture acceptance. This engineering migration does not revise the research ontology or advance the admitted gitlinks.
 
+The member's subsequent [first new-pipeline dark acceptance](optic_system/docs/reports/2026-11-25-udc-pipeline-dark-acceptance.md) records an actual phone capture/export/decode success with independent observation/file checks. It accepts this dark-path execution, while preserving first-frame effects and the distinction from radiometric, point-source or wavelength-mechanism evidence. The exact host-task and Android acquisition commits remain in that dated report; Meta gitlinks are unchanged.
+
 ## Clone and restore
 
 ```powershell
