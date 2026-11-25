@@ -48,6 +48,8 @@ The [2026-11-25 task-pipeline refactor](optic_system/docs/reports/2026-11-25-udc
 
 The member's subsequent [first new-pipeline dark acceptance](optic_system/docs/reports/2026-11-25-udc-pipeline-dark-acceptance.md) records an actual phone capture/export/decode success with independent observation/file checks. It accepts this dark-path execution, while preserving first-frame effects and the distinction from radiometric, point-source or wavelength-mechanism evidence. The exact host-task and Android acquisition commits remain in that dated report; Meta gitlinks are unchanged.
 
+The subsequent [400–700 nm phone camera-parameter experiment](optic_system/docs/reports/2026-11-25-udc-band-camera-parameters.md) records 31 nominal TLS settings without a bandpass filter, exposure selection by the maximum pixel over all frames, and a 14 µs search start for the resumed bands. Independent checks accept the selected exposures and acquisition records for that fixed setup; source spectral purity and PSF wavelength mechanisms remain unverified. This phone experiment is development evidence outside the admitted gitlinks and does not change the LCD reconstruction's 21-band protocol.
+
 ## Clone and restore
 
 ```powershell
