@@ -9,3 +9,8 @@
 /outputs/
 /experiment-output/
 /*.log
+
+# Local Android platform tools and phone dumps (private device evidence; never commit)
+/platform-tools-latest-windows/
+/axon20_camera.txt
+/axon20_properties.txt

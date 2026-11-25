@@ -52,6 +52,8 @@ The subsequent [400–700 nm phone camera-parameter experiment](optic_system/doc
 
 Its subsequent [31-band ROI/PSF analysis](optic_system/docs/reports/2026-11-25-udc-roi-psf-processing.md) derives fixed crops and signed unit-total kernels from the existing phone confirmations, retaining original amplitudes and recording background/noise limitations. It is offline development evidence, with separate acquisition and processing commits, and does not certify nonnegative physical kernels or advance Meta pins.
 
+The [2026-11-26 RAW-provenance audit](optic_system/docs/reports/2026-11-26-udc-raw-provenance.md) answers whether the Axon 20 front stream bypasses the ISP, using existing exports only. It separates what the data shows (Bayer mosaic, linear exposure response, no demosaic/AWB/tone-curve/denoise signature, a quad-CFA sensor read out binned at 3264×2448) from what it cannot show (HAL-declared lens shading correction, any linear RAW-domain gain, display-dependent vendor processing). Reconstruction and downstream results that rest on "this is a RAW measurement" keep that narrower, documented meaning; Meta gitlinks and the 21-band protocol are unchanged.
+
 ## Clone and restore
 
 ```powershell
