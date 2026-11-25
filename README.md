@@ -42,6 +42,8 @@ The member owns the [dated experimental acceptance and limitations](optic_system
 
 The separately authorized Axon 20 phone experiment has a [2026-11-23 exposure-response report](optic_system/docs/reports/2026-11-23-axon20-exposure-response.md) in the current development checkout (`codex/axon20-camera2-raw`, local report commit `8fe84c7`). Exposure-response diagnostics are complete; calibrated flat-field/radiometric linearity and point-source PSF acceptance remain pending. This report is unpublished development evidence outside the admitted gitlink, so a pin-only restore does not include it. Detailed observations and the actual acquisition version remain in the member report; this status link does not constitute software integration or optical equivalence with the LCD prototype.
 
+The phone's [2026-11-25 remote-environment deployment](optic_system/docs/reports/2026-11-25-axon20-remote-environment.md) is also documented in that member development line. It records the independently deployed host tools and desktop-ADB/SSH access checks while preserving the old optical acquisition environment. This remains development evidence outside the admitted pins; it adds no new optical measurement or scientific acceptance.
+
 ## Clone and restore
 
 ```powershell
