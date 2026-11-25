@@ -44,6 +44,8 @@ The separately authorized Axon 20 phone experiment has a [2026-11-23 exposure-re
 
 The phone's [2026-11-25 remote-environment deployment](optic_system/docs/reports/2026-11-25-axon20-remote-environment.md) is also documented in that member development line. It records the independently deployed host tools and desktop-ADB/SSH access checks while preserving the old optical acquisition environment. This remains development evidence outside the admitted pins; it adds no new optical measurement or scientific acceptance.
 
+The [2026-11-25 task-pipeline refactor](optic_system/docs/reports/2026-11-25-udc-task-pipeline.md) implements separate LCD laboratory and real-UDC Camera2 tasks on member branch `codex/udc-task-pipeline`, with shared array-level ROI/center analysis. Its [reuse and replacement map](optic_system/docs/task_pipeline.md) preserves source-specific calibration, records and coordinates. Local/remote software checks and existing-data replay are documented separately from future physical capture acceptance. This engineering migration does not revise the research ontology or advance the admitted gitlinks.
+
 ## Clone and restore
 
 ```powershell
