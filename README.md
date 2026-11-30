@@ -71,6 +71,17 @@ On 2026-11-30 a review of the modelling assumptions established that the five-ba
 
 The `optic_system` gitlink advances from the 2026-10-17 fixed-display milestone (`e616214`) to `7ae87ab` on `udc-main`, spanning 19 member commits: the verified 21-band fixed-display PSF record, the Axon 20 Camera2/RAW probe and no-root validation, occluded-dark and exposure-response diagnostics, the remote-host deployment, the separate LCD/UDC task pipelines, the 31-band peak-safe exposure and ROI/PSF records, the RAW-provenance audit, HDR bracket fusion and its controls, session preparation with build signing and preflight, and the five-band sweep above. `udc-main` was fast-forwarded to the same commit and pushed; every report linked in this status was verified present at the pinned commit, and the member checkout was clean when the gitlink was taken. The pin records the admitted software version only: no member code was changed for this update, no hardware was re-run, and the acquisition commits named inside the dated reports remain the actual experimental versions. The frozen 21-band `reconstruction` protocol and its pin are untouched.
 
+## Working-tree state, 2026-11-30
+
+The submodule pins are **unchanged**: `optic_system` at `7ae87ab` on `udc-main`, `reconstruction` at `ef07c1b`. The two 2026-11-30 registry documents, and every link this README now makes to them, live on `optic_system` branch `codex/udc-task-pipeline` (through `3511ec8`) and on `reconstruction` `main` (through `42c2302`). Both are pushed, so the commits are retrievable, but a fresh recursive clone restores the older members and will not contain those documents until the pins advance.
+
+Advancing them is a separate, deliberate act:
+
+* the `optic_system` advance would also admit the two-angle re-shoot driver (`5a0957d`) into the pin, which is code, not documentation;
+* the `reconstruction` advance would admit the frozen-G4 protocol and D6 pipeline commits that the 2026-11-27 admission deliberately left out of the pin.
+
+Neither should happen as a side effect of a documentation clean-up.
+
 ## Clone and restore
 
 ```powershell
