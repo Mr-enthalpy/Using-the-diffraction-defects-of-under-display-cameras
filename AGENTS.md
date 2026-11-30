@@ -40,6 +40,8 @@ Keep detailed dated experimental acceptance in the owning member and link to it 
 
 ## Complexity control
 
+Most work preceding the current 2026-12-01 work is exploratory. Keep its code, documents and assets outside the default workflow, with explicit historical/evidence entry points. Preserve raw evidence and narrowly admitted frozen protocols; do not promote today's exploration solely because it is newer. Maintained branches and clean workspaces are source-management facts, not scientific acceptance.
+
 Unified research management does not merge engineering implementations. The root currently performs no experimental data storage, optical modelling or training, and has no shared Python package, virtual environment, aggregated requirements or root build system.
 
 Without a concrete authorized need, do not introduce unified RPC/service meshes, generic artifact lifecycles, cross-repository schema registries, large workflow engines, global task schedulers, automatic code synchronization, speculative interfaces or placeholder directories for nonexistent members. Keep private device configuration, machine paths, environments and experimental outputs out of Git. Do not delete or relocate acquired data without explicit authorization.
