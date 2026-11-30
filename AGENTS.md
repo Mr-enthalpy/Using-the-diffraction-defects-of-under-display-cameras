@@ -2,7 +2,7 @@
 
 ## Research ontology
 
-Two apparatus exist and must not be mixed. The field-level record is `optic_system/docs/reports/2026-11-30-apparatus-register.md` (member branch `codex/udc-task-pipeline`, ahead of the admitted pin); this section owns the research reading of it.
+Two apparatus exist and must not be mixed. The field-level record is `optic_system/docs/reports/2026-11-30-apparatus-register.md` on the member's maintained `udc-main` line, ahead of the admitted pin; this section owns the research reading of it. At a restored pin, consult the remote member report linked from README rather than assuming the newer local path exists.
 
 **A — LCD near-pupil prototype.** Lamp, monochromator, external monochrome LCD, FlyCapture2 camera; new results 2026-10-17 to 2026-10-19. It produced the 21-band measured kernels that the frozen `reconstruction` protocol consumes. It is not optically equivalent to a real under-display camera: its PSFs, Bayer response, spatial sampling, noise and field dependence cannot be extrapolated to a phone. A stopped producing new PSF evidence on 2026-11-25.
 
@@ -55,4 +55,4 @@ Without a concrete authorized need, do not introduce unified RPC/service meshes,
 - Every integration must be recoverable from Git commits. Check both remotes, `.gitmodules`, the pinned SHA and a fresh recursive clone when initializing or changing repository membership.
 - Use each member's documented local test environment. Keep hardware tests opt-in and report unexecuted checks accurately.
 
-The admitted acquisition line for new PSF evidence is system B, implemented in `optic_system`. Development commits currently sit on branch `codex/udc-task-pipeline`; `udc-main` remains the maintained default line and does not yet contain them. The exact accepted version is recorded solely by the Git Submodule pin, not by a manually maintained version table: the pin and the working branch may legitimately differ until that branch is merged, and that difference must be resolved before any pin update is claimed as integration.
+The admitted acquisition line for new PSF evidence is system B, implemented in `optic_system`. The 2026-12-01 research consolidation is published on maintained branch `udc-main`; historical feature branches may remain as provenance. The exact accepted version is recorded solely by the Git Submodule pin: publication or a branch merge does not advance scientific or software admission. Keep restored member checkouts at their pins unless actively developing; use the remote research-summary links for newer results. A future pin update must separately verify the proposed commit combination and its compatibility.
