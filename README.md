@@ -2,7 +2,7 @@
 
 This Meta Repository owns research direction, cross-repository coordination and verified Git Submodule pins. Implementations, measurements and detailed evidence belong to the independent members.
 
-## Current research, 2026-12-01
+## Current research, 2026-12-02
 
 **System A** is the LCD near-pupil prototype that produced the 2026-10 measured 21-band kernels. **System B** is the Axon 20 front camera through its own display, illuminated by the lamp/monochromator and a 50 µm pinhole via a powered off-axis parabolic mirror. The approximately 115+635 mm path is not a free-space point-source conjugate. B has no external LCD in its optical path. Hardware parameters and evidence must not be transferred between them.
 
@@ -10,7 +10,7 @@ System B work is published on the optical member's maintained `udc-main` branch.
 
 ## Research evidence — explicit reference
 
-**Resume PSF work from the member's [current stage and handoff](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/psf-current-state.md), then its [roadmap](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/roadmap.md).** Physics modelling and experimental metrology now proceed alongside one another; complete ghost/background separation is not a prerequisite for proposing the physical model. Detailed progress is maintained only in the member, not duplicated here. These remote entry points also work when the local member is restored to an older admitted pin.
+**Resume PSF work from the member's [current stage and handoff](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/psf-current-state.md), then its [roadmap](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/roadmap.md).** The [2026-12-02 stage decision](docs/research/2026-12-02-expanded-experiment-direction.md) makes expanded E1/E2 observations the main line: dense full-frame spectral baselines, representative-wavelength interventions, targeted expansion and independently reserved validation. Existing I1/I2 interpretations are frozen as exploratory baselines; repeated near-cancellation optimization and new empirical components are deferred. Complete ghost/background separation and T1/T2/T3 admission are not prerequisites for new identification experiments. Detailed progress is maintained only in the member, not duplicated here. These remote entry points also work when the local member is restored to an older admitted pin.
 
 The [PSF evidence index](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/reports/2026-12-01-psf-research-summary.md) records findings and limits without promoting them into the normal workflow.
 
