@@ -2,7 +2,9 @@
 
 This Meta Repository owns research direction, cross-repository coordination and verified Git Submodule pins. Implementations, measurements and detailed evidence belong to the independent members.
 
-## Current research, 2026-12-02
+## Current research, 2026-12-10
+
+Expanded E1/E2 experiments remain the priority for system B. The long-term shared asset is the physical forward operator and its related primitives. Networks consume those operators and are evaluated for their own tasks. The [operator research direction and engineering handoff](docs/research/2026-12-10-physics-operator-direction.md) defines what a researcher supplies before delegating equivalent implementations, GPU optimization, memory management or benchmarking.
 
 **System A** is the LCD near-pupil prototype that produced the 2026-10 measured 21-band kernels. **System B** is the Axon 20 front camera through its own display, illuminated by the lamp/monochromator and a 50 µm pinhole via a powered off-axis parabolic mirror. The approximately 115+635 mm path is not a free-space point-source conjugate. B has no external LCD in its optical path. Hardware parameters and evidence must not be transferred between them.
 
