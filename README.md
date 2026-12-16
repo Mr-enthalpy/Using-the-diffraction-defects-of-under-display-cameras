@@ -20,6 +20,12 @@ The observed diffraction array and repeatable weaker lattice classes provide geo
 
 The intended model is an equivalent periodic complex transmission with Fraunhofer propagation, retained cross terms and finite system response. No model output is a measured PSF. Existing negative collapse and D5.4 results remain evidence; changing intensities or incomplete peak matching do not negate observed periodic geometry.
 
+The [finite-window inverse problem with a reversed secondary image](docs/research/2026-12-17-reversed-image-quotient.md) characterizes which scene quantities survive an unknown secondary-path strength. Its two-path assumptions remain unverified for system B.
+
+The [single-spectrum diffraction example](docs/research/2026-12-17-finite-window-color.md) removes the secondary path and ties all bands to one brightness map. It proves how a larger sensor window and uncertainty in that map change spectral identifiability in a fully specified optical example.
+
+The [two-scene spectral gain analysis](docs/research/2026-12-17-spectral-gain-quotient.md) lets the relative throughput vary across bands. It identifies a calibration ambiguity, a symmetry constraint on the diffraction measurements and conditions for jointly recovering relative gains and scene spectra in the same idealized example.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
