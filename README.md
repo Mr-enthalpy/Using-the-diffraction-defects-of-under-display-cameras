@@ -28,6 +28,8 @@ The [two-scene spectral gain analysis](docs/research/2026-12-17-spectral-gain-qu
 
 The [direct spectral readout](docs/research/2026-12-17-spectral-readout.md) derives a median-eigenvalue decoder, identifies observable spatial directions, and extracts spectral contrasts between scenes without knowing their common gain. It also proves a worst-case error formula for linear targets under bounded sensor noise.
 
+The [sampling phase analysis](docs/research/2026-12-17-sampling-phase.md) proves how a relative shift changes five hidden directions in the ideal camera. It constructs a two-coordinate position readout and a counterexample with unknown phase-dependent black levels. Allowing one spot to change shape while preserving both marginals gives sharp local bounds on position and spectral ambiguity. Section 8 proves how many continuous calibration outputs suffice to match the fully calibrated error rate near the example image.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
