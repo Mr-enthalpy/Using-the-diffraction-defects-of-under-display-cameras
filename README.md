@@ -30,6 +30,8 @@ The [direct spectral readout](docs/research/2026-12-17-spectral-readout.md) deri
 
 The [sampling phase analysis](docs/research/2026-12-17-sampling-phase.md) proves how a relative shift changes five hidden directions in the ideal camera. It constructs a two-coordinate position readout and a counterexample with unknown phase-dependent black levels. Allowing one spot to change shape while preserving both marginals gives sharp local bounds on position and spectral ambiguity. Section 8 proves how many continuous calibration outputs suffice to match the fully calibrated error rate near the example image.
 
+The [calibration message bounds](docs/research/2026-12-17-calibration-messages.md) quantify the extra information needed when a calibration must serve unknown scenes. They give sharp worst-case errors for any message budget in the local ideal model. Section 6 derives how drift between one monochromatic reference and a scene affects spectral uncertainty, including the interaction of registration and black-level errors.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
