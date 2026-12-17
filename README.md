@@ -48,6 +48,8 @@ The [soft edge analysis](docs/research/2026-12-17-soft-edges.md) proves how a na
 
 The [finite calibration certificate](docs/research/2026-12-17-shift-certificate.md) converts sampled point references into bounds valid over continuous source positions. It compares a periodic square-hole array and a uniformly attenuated square of equal outer width and throughput using independent worst-case upper and lower bounds.
 
+The [spatial color analysis](docs/research/2026-12-17-color-boundary.md) asks which side of a boundary carries which spectrum, even given both marginal distributions. It derives a noise and window resolution law and a sharp asymptotic threshold for uncertainty in a shared calibration origin. Allowing each point to move independently can change vanishing error to maximal error.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
