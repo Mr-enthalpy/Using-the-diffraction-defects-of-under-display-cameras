@@ -44,6 +44,8 @@ The [spectral moment analysis](docs/research/2026-12-17-spectral-moments.md) der
 
 The [rectangular edge analysis](docs/research/2026-12-17-rectangular-edges.md) reads a second spectral moment from two intersecting slope changes. It gives matching noise and finite-window bounds, including the transition when a spectral restriction is relaxed, and an exact binary mask ambiguity for partial calibration.
 
+The [soft edge analysis](docs/research/2026-12-17-soft-edges.md) proves how a narrow transition in the pupil can reveal five spectral totals. It derives the roles of window size and noise, eliminates a shared unknown width in one regime and tests finite pixel readouts that fail when scene positions change.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
