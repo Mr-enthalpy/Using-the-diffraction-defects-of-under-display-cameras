@@ -34,6 +34,8 @@ The [calibration message bounds](docs/research/2026-12-17-calibration-messages.m
 
 The [delay spectrum analysis](docs/research/2026-12-17-delay-spectrum.md) derives sharp interpolation orders for normalized diffraction patterns and constructs cameras that agree at all five nominal wavelengths. It certifies the minimum path span for a nonnegative coherent addition to vanish at all five lines under explicit nondispersive assumptions. Section 8 treats finite pixel integrals and the noise cost of extracting spectral derivatives from a narrow line.
 
+The [blind broadband analysis](docs/research/2026-12-17-blind-broadband.md) separates the effective spectrum from normalized monochromatic responses in an ideal array of identical circular or elliptical openings. It proves stability bounds with unknown geometry, gives finite-sensor conditions and retains failed synthetic line-count estimates.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
