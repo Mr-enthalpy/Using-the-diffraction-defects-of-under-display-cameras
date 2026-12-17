@@ -20,6 +20,12 @@ The observed diffraction array and repeatable weaker lattice classes provide geo
 
 The intended model is an equivalent periodic complex transmission with Fraunhofer propagation, retained cross terms and finite system response. No model output is a measured PSF. Existing negative collapse and D5.4 results remain evidence; changing intensities or incomplete peak matching do not negate observed periodic geometry.
 
+## Conditional inverse problems, 2026-12-17
+
+These mathematical examples use different optical and scene assumptions. None changes the experimental status of system B. Each note contains its own proof and a computational check, with dependencies stated in the note. The [Lean file](docs/research/2026-12-17-SpectralFactors.lean) covers only the finite factor criterion.
+
+### Secondary paths, scene shape and calibration
+
 The [finite-window inverse problem with a reversed secondary image](docs/research/2026-12-17-reversed-image-quotient.md) characterizes which scene quantities survive an unknown secondary-path strength. Its two-path assumptions remain unverified for system B.
 
 The [single-spectrum diffraction example](docs/research/2026-12-17-finite-window-color.md) removes the secondary path and ties all bands to one brightness map. It proves how a larger sensor window and uncertainty in that map change spectral identifiability in a fully specified optical example.
@@ -32,6 +38,8 @@ The [sampling phase analysis](docs/research/2026-12-17-sampling-phase.md) proves
 
 The [calibration message bounds](docs/research/2026-12-17-calibration-messages.md) quantify the extra information needed when a calibration must serve unknown scenes. They give sharp worst-case errors for any message budget in the local ideal model. Section 6 derives how drift between one monochromatic reference and a scene affects spectral uncertainty, including the interaction of registration and black-level errors.
 
+### Wavelength, coherence and sampling
+
 The [delay spectrum analysis](docs/research/2026-12-17-delay-spectrum.md) derives sharp interpolation orders for normalized diffraction patterns and constructs cameras that agree at all five nominal wavelengths. It certifies the minimum path span for a nonnegative coherent addition to vanish at all five lines under explicit nondispersive assumptions. Section 8 treats finite pixel integrals and the noise cost of extracting spectral derivatives from a narrow line.
 
 The [blind broadband analysis](docs/research/2026-12-17-blind-broadband.md) separates the effective spectrum from normalized monochromatic responses in an ideal array of identical circular or elliptical openings. It proves stability bounds with unknown geometry, gives finite-sensor conditions and retains failed synthetic line-count estimates.
@@ -39,6 +47,8 @@ The [blind broadband analysis](docs/research/2026-12-17-blind-broadband.md) sepa
 The [coset and coherence analysis](docs/research/2026-12-17-cosets-coherence.md) extracts a periodic order factor from the finite coherent OTF. It gives a conditional five-band inverse, proves the cost of allowing the full scene lattice and constructs a circular-pupil counterexample to recovering odd-order power from two OTF cosets.
 
 The [cutoff circle analysis](docs/research/2026-12-17-cutoff-circles.md) removes the scene lattice. It separates aliased spectral images under explicit pupil and tail conditions, derives a null space from resonant hole positions and quantifies how a finite pixel area can lift that ambiguity.
+
+### From optical boundaries to spatial color
 
 The [spectral moment analysis](docs/research/2026-12-17-spectral-moments.md) derives observable spectral totals from optical interfaces and finite spatial moments. It proves sharp noise bounds, compares two assumptions on out-of-template light and gives a joint calibration and scene error law for a periodic pupil family.
 
@@ -48,7 +58,9 @@ The [soft edge analysis](docs/research/2026-12-17-soft-edges.md) proves how a na
 
 The [finite calibration certificate](docs/research/2026-12-17-shift-certificate.md) converts sampled point references into bounds valid over continuous source positions. It compares a periodic square-hole array and a uniformly attenuated square of equal outer width and throughput using independent worst-case upper and lower bounds.
 
-The [spatial color analysis](docs/research/2026-12-17-color-boundary.md) asks which side of a boundary carries which spectrum, even given both marginal distributions. It derives a noise and window resolution law and a sharp asymptotic threshold for uncertainty in a shared calibration origin. Allowing each point to move independently can change vanishing error to maximal error.
+The [spatial color analysis](docs/research/2026-12-17-color-boundary.md) asks which side of a boundary carries which spectrum, even given both marginal distributions. It derives a noise and window resolution law and a sharp asymptotic threshold for uncertainty in a shared calibration origin. In one regime, combining four affine pixel readouts by maxima and minima gives vanishing error while the best single affine readout tends to maximal error.
+
+## Reconstruction evidence
 
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
