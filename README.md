@@ -36,6 +36,8 @@ The [delay spectrum analysis](docs/research/2026-12-17-delay-spectrum.md) derive
 
 The [blind broadband analysis](docs/research/2026-12-17-blind-broadband.md) separates the effective spectrum from normalized monochromatic responses in an ideal array of identical circular or elliptical openings. It proves stability bounds with unknown geometry, gives finite-sensor conditions and retains failed synthetic line-count estimates.
 
+The [coset and coherence analysis](docs/research/2026-12-17-cosets-coherence.md) extracts a periodic order factor from the finite coherent OTF. It gives a conditional five-band inverse, proves the cost of allowing the full scene lattice and constructs a circular-pupil counterexample to recovering odd-order power from two OTF cosets.
+
 The reconstruction track retains system A's frozen 21-band protocol and A6 baseline. Independent R/N1 branches feed C; classification labels/losses must not train N1. Scalar simulation observations are not Bayer RAW. See the [D6 direction](docs/research/2026-11-01-d6-direction.md), member [D6 execution report](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-01-d6/README.md) and [D6.1 downstream protocol](https://github.com/Mr-enthalpy/reconstruction/blob/main/docs/reports/2026-11-02-d6.1-downstream/README.md). No B kernel substitution or new held-out model selection is authorized by the report consolidation.
 
 ## Members and admitted versions
