@@ -2,7 +2,9 @@
 
 These instructions govern this project and its member coordination. For offline investigation within existing permissions, see [现场研究指令](docs/research/field.md). For material provenance and transfer back to the apparatus, see [材料对应页](docs/research/exchange.md). Separate research workspaces manage their own instructions. Preparing a document or a transfer does not authorize acquisition, admission, or changing member pins.
 
-This root coordinates UDC only. Start a concrete investigation from the field page. An unexplained observation can stand on its own. The member's `docs/launch.md` applies only to an explicit request to resume its system B mathematical project. Neither that prompt nor any dated roadmap sets a default task for general research in the independent `inverse-problems` repository. A transfer, review or repository visit does not start a research run.
+This root coordinates UDC only, including when checked out as a submodule. Start a concrete investigation from the field page. An unexplained observation can stand on its own. The reconstruction member's `docs/launch.md` applies only to an explicit request to resume its system B mathematical project. General research uses its own instructions. A transfer, review or repository visit does not start a research run.
+
+Keep UDC independent of any parent checkout. The parent owns its UDC gitlink. Publish and verify a UDC commit before proposing a new parent pin. Keep private working notes and unpublished parent content out of this public repository.
 
 ## Research ontology
 

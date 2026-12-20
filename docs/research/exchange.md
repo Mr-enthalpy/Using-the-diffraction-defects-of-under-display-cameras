@@ -1,8 +1,8 @@
 # 现场记录与一般研究的往来
 
-本页供追溯来源及回到装置核验时使用。一般研究的独立工作区不需要检出本仓。两处通过有版本的材料和结论交换信息，没有新增构建或 Git 子模块依赖。
+本页供追溯来源及回到装置核验时使用。一般研究仓通过子模块固定本仓的提交。UDC 仍可独立检出，继续管理光学与重建成员的版本。上层无需初始化子模块即可使用其自带材料。
 
-首批交接为独立本地仓 `inverse-problems` 的 `89ecc7b721758e60dd08ee34599b53dbf7248b86`。同级存放只是便利。其 `README.md`、`START.md` 和 `records/01.md` 至 `records/17.md` 可单独使用，`SOURCES.md` 提供原件的固定链接。该提交只作本地交接标识，UDC checkout 和验证均不依赖它。原始帧、个人数据、私有脚本与环境未迁移。早期 15 篇和 SpectralFactors 留在本仓，后续推导、Lean 与数值程序留在重建成员。
+首批交接按 01–17 对应下表。原始帧、个人数据、私有脚本与环境未迁移。早期 15 篇和 SpectralFactors 留在本仓，后续推导、Lean 与数值程序留在重建成员。上层的材料版本由上层记录。回传到本公开仓时仅使用获准公开的内容。
 
 ## 怎样续接工作
 
@@ -48,19 +48,17 @@
 - 从 08 回查联合模型与 `Passive/OvalExample.lean` 的 `contrast`。n 个物点对应原 d+1，只有 n+1 项读数，左泄漏丢弃。两点时加入 1/128 使区间接触，三点时即使只有两端状态也有严格碰撞，新增观测同时扩大了输入类。反向从 Lean 实例到 08 可按 `check.py` 还原缩放后的合法输入。回到系统 B，[反向运动](https://github.com/Mr-enthalpy/optic_system/blob/ece93e53bd5ccc8c8a1bab42bf47bc9c6793de38/docs/reports/2026-12-01-ghost-return-model.md)没有证明恰好左右各错一格、无相干项、给定通量关系或固定相容集。这些条件仍缺证据，不能把 1/2048 当设备误差。
 - 另一例是 06 的位移和黑电平。04 记录了局部位移，13 记录了另一批暗场的结构变化。没有证据表明两者在同一场景符合 06 的局部模型。2.87% 不能直接作全图误差球。
 
-## 本地恢复与检查
+## 恢复与检查
 
-在包含两个工作目录的父目录，选择未占用的目标目录。以下从本地提交恢复，不复制未跟踪文件。子模块 URL 仍指向原远端，需有读取权限。
+独立使用时按 [README](../../README.md#clone-and-restore) 选择研究分支。在上层递归恢复后，进入 UDC 目录核对实际版本。
 
 ```powershell
-git clone --no-local -b codex/research-workspaces ./udc-research udc-copy
-git -C udc-copy submodule update --init --recursive
-git -C udc-copy ls-tree HEAD optic_system reconstruction
-git clone --no-local ./inverse-problems math-copy
-python math-copy/check.py
+git rev-parse HEAD
+git ls-tree HEAD optic_system reconstruction
+git submodule status --recursive
 ```
 
-只需现场仓时可跳过最后两行。仅有 GitHub 默认分支不能恢复这两处本地提交。回到改组前可在主仓切回 `codex/ai4math-spectral-identifiability`，不递归切换成员。数学仓独立，保留或另名归档均不改变 UDC 历史。
+维护线可领先固定版本。子模块状态的前导空格表示匹配，`+` 表示版本不同，`-` 表示尚未初始化。改组前的 UDC 快照为 `b68ae381c929f3b1a3958afb52f407b7a61c3d93`，可在独立副本查看。不要在有开发工作的目录强制恢复。
 
 ## 交接时的离线复核
 

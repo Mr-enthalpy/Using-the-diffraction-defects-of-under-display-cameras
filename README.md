@@ -2,7 +2,7 @@
 
 本仓负责两套具体装置的研究、证据边界和成员版本组合。新会话从[现场研究指令](docs/research/field.md)进入，可直接追查[未解释的失败块](https://github.com/Mr-enthalpy/optic_system/blob/ece93e53bd5ccc8c8a1bab42bf47bc9c6793de38/docs/reports/2026-12-15-plate-actions-review.md)。PSF 执行状态只看光学成员的[续接页](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/psf-current-state.md)及[路线图](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/roadmap.md)。
 
-[来源与回查](docs/research/exchange.md)连接独立数学仓 `inverse-problems`。一般研究请直接打开该仓根目录，读其 README 与 START。两仓各自工作，没有互相检出、构建或统一研究路线的要求。
+[来源与回查](docs/research/exchange.md)说明怎样把记录交给一般研究，以及怎样把结论带回现场。UDC 可以独立检出，也可由上层仓作为子模块固定。后者仍由本仓管理光学与重建两个成员的版本。上层仓的研究任务不改变 UDC 的实验权限或验收标准。
 
 ## UDC scope and decisions through 2026-12-10
 
@@ -85,10 +85,10 @@ The earlier [D0–D1 data audit](docs/research/2026-10-19-dataset-audit/README.m
 
 ## Clone and restore
 
-The SSH URL below selects the remote default branch. It does **not** restore this local reorganization. To reproduce this branch use a local clone of this repository as described in the [handoff](docs/research/exchange.md). In a fresh checkout run the submodule command only after choosing the intended root commit. Preserve existing development worktrees.
+For a standalone checkout of the reorganized UDC project, select its research branch explicitly. The remote default branch has a different history. When restoring a parent checkout, use its recursive submodule command to reproduce the pinned UDC commit. Preserve existing development worktrees.
 
 ```powershell
-git clone --recurse-submodules git@github.com:Mr-enthalpy/Using-the-diffraction-defects-of-under-display-cameras.git udc-research
+git clone -b codex/research-workspaces --recurse-submodules git@github.com:Mr-enthalpy/Using-the-diffraction-defects-of-under-display-cameras.git udc-research
 ```
 
 To initialize the committed combination in a fresh checkout, run
