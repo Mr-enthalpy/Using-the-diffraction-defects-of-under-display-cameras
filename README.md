@@ -1,14 +1,16 @@
-# Under-display camera PSF research
+# UDC research
 
-This Meta Repository owns research direction, cross-repository coordination and verified Git Submodule pins. Implementations, measurements and detailed evidence belong to the independent members.
+本仓负责两套具体装置的研究、证据边界和成员版本组合。新会话从[现场研究指令](docs/research/field.md)进入，可直接追查[未解释的失败块](https://github.com/Mr-enthalpy/optic_system/blob/ece93e53bd5ccc8c8a1bab42bf47bc9c6793de38/docs/reports/2026-12-15-plate-actions-review.md)。PSF 执行状态只看光学成员的[续接页](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/psf-current-state.md)及[路线图](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/roadmap.md)。
 
-## Current research, 2026-12-10
+[来源与回查](docs/research/exchange.md)连接独立数学仓 `inverse-problems`。一般研究请直接打开该仓根目录，读其 README 与 START。两仓各自工作，没有互相检出、构建或统一研究路线的要求。
+
+## UDC scope and decisions through 2026-12-10
 
 Expanded E1/E2 experiments remain the priority for system B. The long-term shared asset is the physical forward operator and its related primitives. Networks consume those operators and are evaluated for their own tasks. The [operator research direction and engineering handoff](docs/research/2026-12-10-physics-operator-direction.md) defines what a researcher supplies before delegating equivalent implementations, GPU optimization, memory management or benchmarking.
 
-**System A** is the LCD near-pupil prototype that produced the 2026-10 measured 21-band kernels. **System B** is the Axon 20 front camera through its own display, illuminated by the lamp/monochromator and a 50 µm pinhole via a powered off-axis parabolic mirror. The approximately 115+635 mm path is not a free-space point-source conjugate. B has no external LCD in its optical path. Hardware parameters and evidence must not be transferred between them.
+**System A** is the LCD near-pupil prototype that produced the 2026-10 measured 21-band kernels. **System B** is the Axon 20 front camera through its own display, illuminated by the lamp/monochromator and a 50 µm pinhole via a powered off-axis parabolic mirror. In the early A/B/C poses the approximately 115+635 mm path is not a free-space point-source conjugate. Use the [later OAP and splitter geometry](https://github.com/Mr-enthalpy/optic_system/blob/ece93e53bd5ccc8c8a1bab42bf47bc9c6793de38/docs/reports/2026-12-10-oap-splitter-setup.md) for the corresponding sessions. B has no external LCD in its optical path. Hardware parameters and evidence must not be transferred between them.
 
-System B work is published on the optical member's maintained `udc-main` branch. Start with its [current workflow](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/README.md), [apparatus register](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/reports/2026-11-30-apparatus-register.md) and [physical model contract](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/reports/2026-11-30-psf-model-contract.md). Historical campaign code is isolated under [experiments](https://github.com/Mr-enthalpy/optic_system/tree/udc-main/experiments); dated reports and private outputs are evidence references, not default operating steps. Most work preceding today's work is exploratory, and today's results also require explicit validation.
+System B work is published on the optical member's maintained `udc-main` branch. Start with its [current workflow](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/README.md), [apparatus register](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/reports/2026-11-30-apparatus-register.md) and [physical model contract](https://github.com/Mr-enthalpy/optic_system/blob/udc-main/docs/reports/2026-11-30-psf-model-contract.md). Historical campaign code is isolated under [experiments](https://github.com/Mr-enthalpy/optic_system/tree/udc-main/experiments); dated reports and private outputs are evidence references, not default operating steps. Exploratory work requires explicit validation.
 
 ## Research evidence — explicit reference
 
@@ -21,6 +23,8 @@ The observed diffraction array and repeatable weaker lattice classes provide geo
 The intended model is an equivalent periodic complex transmission with Fraunhofer propagation, retained cross terms and finite system response. No model output is a measured PSF. Existing negative collapse and D5.4 results remain evidence; changing intensities or incomplete peak matching do not negate observed periodic geometry.
 
 ## Conditional inverse problems, 2026-12-17
+
+For later work at the reconstruction pin see [shared readouts](reconstruction/research/shared-readouts/README.md), [research index](reconstruction/research/README.md), [proofs](reconstruction/research/proofs/README.md) and [finite directional measurements](reconstruction/research/proofs/gauge-identifiability.md). This section preserves the original studies as references.
 
 These mathematical examples use different optical and scene assumptions. None changes the experimental status of system B. Each note contains its own proof and a computational check, with dependencies stated in the note. The [Lean file](docs/research/2026-12-17-SpectralFactors.lean) covers only the finite factor criterion.
 
@@ -67,7 +71,7 @@ The reconstruction track retains system A's frozen 21-band protocol and A6 basel
 ## Members and admitted versions
 
 - [optic_system](https://github.com/Mr-enthalpy/optic_system): hardware, capture, raw measurements, PSF modelling and validation. Maintained branch: `udc-main`.
-- [reconstruction](https://github.com/Mr-enthalpy/reconstruction): offline protocols, measured-PSF simulation, reconstruction and task evaluation. Maintained branch: `main`.
+- [reconstruction](https://github.com/Mr-enthalpy/reconstruction): offline protocols, measured-PSF simulation, reconstruction and task evaluation. System A history on `main` at `42c2302`. This tree pins the system B research branch `codex/ai4math-udc`, including the Lean project.
 
 **Published research branches and admitted gitlinks are different.** The 2026-12-01 publication does not advance either pin. Inspect the exact admission with:
 
@@ -81,11 +85,13 @@ The earlier [D0–D1 data audit](docs/research/2026-10-19-dataset-audit/README.m
 
 ## Clone and restore
 
+The SSH URL below selects the remote default branch. It does **not** restore this local reorganization. To reproduce this branch use a local clone of this repository as described in the [handoff](docs/research/exchange.md). In a fresh checkout run the submodule command only after choosing the intended root commit. Preserve existing development worktrees.
+
 ```powershell
 git clone --recurse-submodules git@github.com:Mr-enthalpy/Using-the-diffraction-defects-of-under-display-cameras.git udc-research
 ```
 
-After an ordinary clone, or to restore the committed combination:
+To initialize the committed combination in a fresh checkout, run
 
 ```powershell
 git submodule update --init --recursive
